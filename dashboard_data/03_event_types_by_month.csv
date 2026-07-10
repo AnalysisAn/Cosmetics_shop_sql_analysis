@@ -1,0 +1,13 @@
+"month","event_type","events_count"
+2019-10-01,view,1862050
+2019-10-01,cart,1204218
+2019-10-01,remove_from_cart,577579
+2019-10-01,purchase,245281
+2019-11-01,view,2075993
+2019-11-01,cart,1289632
+2019-11-01,remove_from_cart,701250
+2019-11-01,purchase,322269
+2019-12-01,view,1728221
+2019-12-01,cart,911641
+2019-12-01,remove_from_cart,496498
+2019-12-01,purchase,213066
