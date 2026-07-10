@@ -1,0 +1,1 @@
+# Cosmetics_shop_sql_analysis
